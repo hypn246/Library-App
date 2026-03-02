@@ -1,0 +1,7 @@
+backend/libraryproject/.idea
+backend/libraryproject/.venv
+backend/libraryproject/.env 
+
+frontend/node_modules
+frontend/.expo
+frontend/.env
